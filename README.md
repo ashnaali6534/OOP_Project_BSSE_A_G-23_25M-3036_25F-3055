@@ -3,7 +3,7 @@
 
 * **Course:** CL1004 - Object Oriented Programming (Fall 2026)
 * **University:** National University of Computer & Emerging Sciences (FAST-NUCES), Faisalabad-Chiniot Campus
-* **Section:**SE-3-A 
+* **Section:** SE-3-A 
 * **Group #:** G#23
 
 ---
